@@ -11,7 +11,8 @@
     "pretty": "npx prettier . --write",
     "lint": "eslint . --fix",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "prepare": "husky"
+    "prepare": "husky",
+    "dev-build": "npm ci"
   },
   "author": "Peter Cesmegi",
   "license": "MIT",
