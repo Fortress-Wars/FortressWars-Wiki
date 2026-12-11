@@ -228,6 +228,8 @@ Obtain `{{ kits.engineer.data.ENGINEER_KILL_ELIMINATION_REWARD }}` metal after a
 | ENGINEER_DISPENSE_COOLDOWN_REFRESH_PERCENT | `{{ kits.engineer.data.ENGINEER_DISPENSE_COOLDOWN_REFRESH_PERCENT }}` | The percentage the dispenser will reduce cooldowns by. |
 | ENGINEER_ENTRANCE_TELEPORTER_METAL_COST | `{{ kits.engineer.data.ENGINEER_ENTRANCE_TELEPORTER_METAL_COST }}` | The metal required to place an entrance teleporter. |
 | ENGINEER_ENTRANCE_TELEPORTER_HP | `{{ kits.engineer.data.ENGINEER_ENTRANCE_TELEPORTER_HP }}` | The HP of a entrance teleporter. |
+| ENGINEER_ENTRANCE_TELEPORTER_CHECK_RATE | `{{ kits.engineer.data.ENGINEER_ENTRANCE_TELEPORTER_CHECK_RATE }}` | The rate, in ticks, at which the teleporter checks to teleport entities. |
+| ENGINEER_ENTRANCE_TELEPORTER_ALLOW_ALL_ENTITIES | `{{ kits.engineer.data.ENGINEER_ENTRANCE_TELEPORTER_ALLOW_ALL_ENTITIES }}` | If set, the teleport can teleport all entities types instead of only players. |
 | ENGINEER_EXIT_TELEPORTER_METAL_COST | `{{ kits.engineer.data.ENGINEER_EXIT_TELEPORTER_METAL_COST }}` | The metal required to place an exit teleporter. |
 | ENGINEER_EXIT_TELEPORTER_HP | `{{ kits.engineer.data.ENGINEER_EXIT_TELEPORTER_HP }}` | The HP of a exit teleporter. |
 | ENGINEER_ENTRANCE_EXIT_MAX_DISTANCE | `{{ kits.engineer.data.ENGINEER_ENTRANCE_EXIT_MAX_DISTANCE }}` | The maximum allowed distance, in meters, between exit and entrance teleporters. |
