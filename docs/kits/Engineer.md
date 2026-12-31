@@ -227,6 +227,7 @@ Obtain `{{ kits.engineer.data.ENGINEER_KILL_ELIMINATION_REWARD }}` metal after a
 | ENGINEER_DISPENSER_DISPENSE_METAL | `{{ kits.engineer.data.ENGINEER_DISPENSER_DISPENSE_METAL }}` | The amount of metal the player will receive from a dispenser. |
 | ENGINEER_DISPENSE_COOLDOWN_REFRESH_PERCENT | `{{ kits.engineer.data.ENGINEER_DISPENSE_COOLDOWN_REFRESH_PERCENT }}` | The percentage the dispenser will reduce cooldowns by. |
 | ENGINEER_TELEPORTER_ALLOW_ONLY_GROUND_PLACEMENT | `{{ kits.engineer.data.ENGINEER_TELEPORTER_ALLOW_ONLY_GROUND_PLACEMENT }}` | Only allow placing teleporters on the ground surfaces. |
+| ENGINEER_TELEPORTER_LIMIT_RADIUS | `{{ kits.engineer.data.ENGINEER_TELEPORTER_LIMIT_RADIUS }}` | The minimum distance between entrance and exit teleporters. | 
 | ENGINEER_ENTRANCE_TELEPORTER_METAL_COST | `{{ kits.engineer.data.ENGINEER_ENTRANCE_TELEPORTER_METAL_COST }}` | The metal required to place an entrance teleporter. |
 | ENGINEER_ENTRANCE_TELEPORTER_HP | `{{ kits.engineer.data.ENGINEER_ENTRANCE_TELEPORTER_HP }}` | The HP of a entrance teleporter. |
 | ENGINEER_ENTRANCE_TELEPORTER_CHECK_RATE | `{{ kits.engineer.data.ENGINEER_ENTRANCE_TELEPORTER_CHECK_RATE }}` | The rate, in ticks, at which the teleporter checks to teleport entities. |
