@@ -90,7 +90,7 @@ Sentries will shoot at allies if they are hacked.
 
 ## Dispensers
 
-Dispensers are `Engineer Blocks` that will give consumables to allies. Placing a dispenser costs `{{ kits.engineer.data.ENGINEER_DISPENSER_METAL_COST }}` metal. Players cannot place dispensers within `{{ kits.engineer.data.ENGINEER_DISPENSER_LIMIT_RADIUS }}` meters of friendly Dispensers. Dispensers will dispense potions and other consumables every `{{ kits.engineer.data.ENGINEER_DISPENSER_DISPENSE_RATE }}` ticks to all allies within a `{{ kits.engineer.data.ENGINEER_DISPENSER_DISPENSE_RADIUS }}` meter radius. In addition, when Dispensers dispense, they will refresh all ability cooldowns by `{{ kits.engineer.data.ENGINEER_DISPENSE_COOLDOWN_REFRESH_PERCENT }}%`.
+Dispensers are `Engineer Blocks` that will give consumables to allies. Placing a dispenser costs `{{ kits.engineer.data.ENGINEER_DISPENSER_METAL_COST }}` metal. Players cannot place dispensers within `{{ kits.engineer.data.ENGINEER_DISPENSER_LIMIT_RADIUS }}` meters of friendly Dispensers. Dispensers will dispense potions and other consumables every `{{ kits.engineer.data.ENGINEER_DISPENSER_DISPENSE_RATE }}` ticks to all allies within a `{{ kits.engineer.data.ENGINEER_DISPENSER_DISPENSE_RADIUS }}` meter radius. Dispensers repair nearby friendly structures. In addition, when Dispensers dispense, they will refresh all ability cooldowns by `{{ kits.engineer.data.ENGINEER_DISPENSE_COOLDOWN_REFRESH_PERCENT }}%`.
 
 ![Dispenser](../assets/kits/engineer/Engineer%20-%20Dispenser.gif)
 
@@ -222,6 +222,7 @@ Obtain `{{ kits.engineer.data.ENGINEER_KILL_ELIMINATION_REWARD }}` metal after a
 | ENGINEER_DISPENSER_DISPENSE_RADIUS | `{{ kits.engineer.data.ENGINEER_DISPENSER_DISPENSE_RADIUS }}` | The radius of a dispenser. |
 | ENGINEER_DISPENSER_LIMIT_RADIUS | `{{ kits.engineer.data.ENGINEER_DISPENSER_LIMIT_RADIUS }}` | Determines how many meters apart friendly dispensers must be placed from one another. |
 | ENGINEER_DISPENSER_METAL_COST | `{{ kits.engineer.data.ENGINEER_DISPENSER_METAL_COST }}` | The metal required to place a dispenser. |
+| ENGINEER_DISPENSER_DISPENSE_REPAIR_AMOUNT | `{{ kits.engineer.data.ENGINEER_DISPENSER_DISPENSE_REPAIR_AMOUNT }}` | The amount by which to repair friendly structures. | 
 | ENGINEER_MAX_DISPENSERS | `{{ kits.engineer.data.ENGINEER_MAX_DISPENSERS }}` | The maxiumum number of dispensers the player can have placed at once. |
 | ENGINEER_DISPENSER_HP | `{{ kits.engineer.data.ENGINEER_DISPENSER_HP }}` | The HP of a dispenser. |
 | ENGINEER_DISPENSER_DISPENSE_METAL | `{{ kits.engineer.data.ENGINEER_DISPENSER_DISPENSE_METAL }}` | The amount of metal the player will receive from a dispenser. |
