@@ -206,6 +206,7 @@ Obtain `{{ kits.engineer.data.ENGINEER_KILL_ELIMINATION_REWARD }}` metal after a
 | ENGINEER_WRENCH_SPEED | `{{ kits.engineer.data.ENGINEER_WRENCH_SPEED }}` | The base speed of the wrench. |
 | ENGINEER_WRENCH_REPAIR_AMOUNT | `{{ kits.engineer.data.ENGINEER_WRENCH_REPAIR_AMOUNT }}` | The amount of HP when repairing `Engineer Blocks` |
 | ENGINEER_WRENCH_REPAIR_METAL_AMOUNT | `{{ kits.engineer.data.ENGINEER_WRENCH_REPAIR_METAL_AMOUNT }}` | The amount of metal used when repairing `Engineer Blocks` |
+| ENGINEER_STRUCTURE_EXPLOSION_DAMAGE_MULTIPLIER | `{{ kits.engineer.data.ENGINEER_STRUCTURE_EXPLOSION_DAMAGE_MULTIPLIER }}` | The multiplier of damage taken by structure blocks when receiving explosion damage |
 | ENGINEER_SENTRY_WARMUP | `{{ kits.engineer.data.ENGINEER_SENTRY_WARMUP }}` | The time, in ticks, it takes for a sentry to warm up before firing. |
 | ENGINEER_SENTRY_FIRE_RATE | `{{ kits.engineer.data.ENGINEER_SENTRY_FIRE_RATE }}` | The fire rate, in ticks, of a sentry. |
 | ENGINEER_SENTRY_FIRE_RADIUS | `{{ kits.engineer.data.ENGINEER_SENTRY_FIRE_RADIUS }}` | The target radius of a sentry. |
